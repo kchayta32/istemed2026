@@ -133,7 +133,7 @@
             </div>
             <div class="about-image">
                 <div class="image-frame">
-                    <img src="assets/images/bg.jpg" alt="Conference venue">
+                    <img src="assets/images/EmpressHotel.png" alt="Conference venue">
                     <div class="image-overlay">
                         <span>📍 Chiang Mai, Thailand</span>
                     </div>
@@ -641,4 +641,5 @@
             }
         });
     });
+
 </script>
